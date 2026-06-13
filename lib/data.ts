@@ -24,3 +24,4 @@ export const API_ENDPOINT = 'https://api.llm7.io/v1/chat/completions';
 export const API_MODEL = 'gpt-3.5-turbo';
 // recheck this
 // fix later
+// works
